@@ -3,7 +3,7 @@
 - **Candidate Name:** Hasic Abhinay Varma
 - **Institution:** Vellore Institute of Technology, AP
 - **Roll Number:** 23BCE8907
-- **GitHub Repository Link:** <paste your new repo link here>
+- **GitHub Repository Link:** https://github.com/Abhi-stack143/bond-pricing-engine
 - **Target Commit Hash:** <paste commit hash after you push>
 
 ## 1. Problem Definition
