@@ -1,0 +1,164 @@
+{
+  "settlement_date": "2025-06-10",
+  "holidays": [
+    "2025-06-07",
+    "2025-08-15",
+    "2025-08-27",
+    "2025-10-02",
+    "2025-10-21",
+    "2025-11-05",
+    "2025-12-25"
+  ],
+  "curve": {
+    "tenors": [
+      0.25,
+      0.5,
+      1,
+      2,
+      5,
+      10,
+      30
+    ],
+    "zeros": [
+      0.056,
+      0.057,
+      0.058,
+      0.061,
+      0.064,
+      0.068,
+      0.071
+    ]
+  },
+  "demand_orders": {
+    "prices": [
+      97.0,
+      97.6,
+      98.2,
+      98.8,
+      99.4,
+      100.0,
+      100.6,
+      101.2,
+      101.8,
+      102.4,
+      103.0
+    ],
+    "quantities_cr": [
+      43.2,
+      43.0,
+      42.3,
+      41.1,
+      40.5,
+      39.8,
+      39.6,
+      38.8,
+      38.5,
+      37.1,
+      37.6
+    ]
+  },
+  "bonds": [
+    {
+      "id": "GSEC-6.79-2034",
+      "issue": "2023-10-07",
+      "maturity": "2034-10-07",
+      "coupon": 0.0679,
+      "freq": 2,
+      "dc": "30/360",
+      "bdc": "FOLLOWING",
+      "clean_price": 102.4
+    },
+    {
+      "id": "GSEC-7.10-2029",
+      "issue": "2023-04-08",
+      "maturity": "2029-04-08",
+      "coupon": 0.071,
+      "freq": 2,
+      "dc": "30/360",
+      "bdc": "FOLLOWING",
+      "clean_price": 103.15
+    },
+    {
+      "id": "SDL-7.45-2033",
+      "issue": "2023-03-15",
+      "maturity": "2033-03-15",
+      "coupon": 0.0745,
+      "freq": 2,
+      "dc": "30/360",
+      "bdc": "FOLLOWING",
+      "clean_price": 101.1
+    },
+    {
+      "id": "CORP-AAA-8.20-2028",
+      "issue": "2023-08-31",
+      "maturity": "2028-08-31",
+      "coupon": 0.082,
+      "freq": 1,
+      "dc": "ACT/365F",
+      "bdc": "MODIFIED_FOLLOWING",
+      "eom": true,
+      "clean_price": 100.85
+    },
+    {
+      "id": "NCD-MONTHLY-9.50-2027",
+      "issue": "2024-07-10",
+      "maturity": "2027-07-10",
+      "coupon": 0.095,
+      "freq": 12,
+      "dc": "30E/360",
+      "bdc": "FOLLOWING",
+      "clean_price": 100.3
+    },
+    {
+      "id": "NCD-QTR-9.10-2028",
+      "issue": "2024-02-29",
+      "maturity": "2028-02-29",
+      "coupon": 0.091,
+      "freq": 4,
+      "dc": "ACT/360",
+      "bdc": "FOLLOWING",
+      "eom": true,
+      "clean_price": 99.6
+    },
+    {
+      "id": "ZCB-2027",
+      "issue": "2024-01-01",
+      "maturity": "2027-01-01",
+      "coupon": 0.0,
+      "freq": 0,
+      "dc": "ACT/365F",
+      "clean_price": 90.4
+    },
+    {
+      "id": "INFRA-LONG-7.60-2045",
+      "issue": "2015-03-20",
+      "maturity": "2045-03-20",
+      "coupon": 0.076,
+      "freq": 1,
+      "dc": "ACT/ACT ISDA",
+      "bdc": "FOLLOWING",
+      "clean_price": 104.9
+    },
+    {
+      "id": "STUB-FIRST-8.00-2031",
+      "issue": "2025-04-20",
+      "maturity": "2031-01-15",
+      "coupon": 0.08,
+      "freq": 2,
+      "dc": "ACT/ACT ICMA",
+      "bdc": "FOLLOWING",
+      "clean_price": 100.0
+    },
+    {
+      "id": "DEEP-DISCOUNT-2035",
+      "issue": "2020-11-30",
+      "maturity": "2035-11-30",
+      "coupon": 0.03,
+      "freq": 2,
+      "dc": "30/360",
+      "eom": true,
+      "bdc": "FOLLOWING",
+      "clean_price": 68.5
+    }
+  ]
+}
